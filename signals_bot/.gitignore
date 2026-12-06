@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+state.json
+bot_offset.json
+news_state.json
+logs/
+.pytest_cache/
+.cache/
+backups/
+estado.json
+dashboard.html
+.DS_Store

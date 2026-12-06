@@ -1,0 +1,7 @@
+{
+  "_nota": "Datos de valoración que el asistente actualiza al abrir el chat (búsqueda web). CAPE de Shiller: promedio histórico ≈ 17.5. Las fuentes de nov-2026 difieren según la fecha (36.4 el 20-nov, 37.9 el 25-nov, ~40 en el dato mensual).",
+  "cape_sp500": {"valor": 37.0, "rango_fuentes": [36.4, 40.7], "fecha": "2026-11-25", "fuente": "ainvest/ycharts/finanzapedia (búsqueda web)"},
+  "inflacion_largo_plazo_colombia": 0.04,
+  "supuestos": {"peso_valoracion": 0.6, "nota": "Retorno esperado = 60% basado en valoración actual + 40% en promedio histórico de largo plazo (mi supuesto). Cámbialo si no confías en la valoración."},
+  "previos_largo_plazo_usd": {"sp500": 0.10, "internacional": 0.08, "dividendos": 0.09, "oro": 0.04, "cripto": 0.15}
+}

@@ -1,0 +1,11 @@
+{
+  "_nota": "Pronósticos de analistas para USD/COP. El asistente los actualiza al abrir el chat (búsqueda web). 'peso' = 0 si la fuente está desactualizada.",
+  "actualizado": "2026-11-29",
+  "pronosticos": [
+    {"fuente": "Encuesta de analistas del Banco de la República (Bloomberg Línea)", "nivel": 3406, "horizonte": "cierre de 2027", "meses": 13, "peso": 1},
+    {"fuente": "Credicorp Capital (Portafolio)", "nivel": 3600, "horizonte": "cierre de 2027", "meses": 13, "peso": 1},
+    {"fuente": "Credicorp Capital (Portafolio)", "nivel": 3250, "horizonte": "cierre de 2026", "meses": 1, "peso": 0},
+    {"fuente": "Goldman Sachs (El Colombiano, julio de 2026; desactualizado: el dólar estaba en 3,100-3,240)", "nivel": 3200, "horizonte": "12 meses desde julio de 2026", "meses": 8, "peso": 0}
+  ],
+  "contexto": "El dólar tocó 3,097 el 31-jul-2026 (mínimo desde 2019) y rebotó a ≈3,470-3,500. Varios analistas ven el peso por encima de su rango de equilibrio y una corrección gradual hacia 2027; los riesgos fiscales y externos pesan más."
+}

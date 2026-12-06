@@ -1,0 +1,6 @@
+fecha,tipo,activo,cantidad,precio_usd,monto_usd,trm,monto_cop,nota
+2026-11-29,posicion_inicial,HYPE32196-USD,54.5041609941938,80,4360.332879535505,4000,17441332,costo derivado del precio promedio que informó el usuario; TRM de compra ≈ 4000 informada por el usuario
+2026-11-29,posicion_inicial,SOL-USD,27.816411092566412,100,2781.6411092566414,4000,11126564,costo derivado del precio promedio que informó el usuario; TRM de compra ≈ 4000 informada por el usuario
+2026-11-29,posicion_inicial,ETH-USD,1.2081891093226051,2500,3020.472773306513,4000,12081891,costo derivado del precio promedio que informó el usuario; TRM de compra ≈ 4000 informada por el usuario
+2026-11-29,posicion_inicial,BTC-USD,0.02500823676235552,90000,2250.741308611997,4000,9002965,costo derivado del precio promedio que informó el usuario; TRM de compra ≈ 4000 informada por el usuario
+2026-11-29,posicion_inicial,VOO,0.8958031915722474,669.7899780273438,600,4000,2400000,sin costo conocido: se toma el valor del día (resultado parte desde 0); TRM de compra ≈ 4000 informada por el usuario

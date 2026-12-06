@@ -1,0 +1,68 @@
+{
+ "_nota": "Pesos APROXIMADOS por región de cada fondo (suman 1). No son datos en vivo: verifica en la ficha del emisor (Vanguard, Schwab, SPDR) y edita. Fecha de la estimación: 2026-11.",
+ "VOO": {
+  "EE. UU.": 1.0
+ },
+ "SCHD": {
+  "EE. UU.": 1.0
+ },
+ "QQQ": {
+  "EE. UU.": 1.0
+ },
+ "VXUS": {
+  "Europa": 0.38,
+  "Asia desarrollada": 0.22,
+  "Emergentes": 0.28,
+  "Canadá": 0.07,
+  "Otros": 0.05
+ },
+ "VWO": {
+  "Emergentes": 1.0
+ },
+ "GLD": {
+  "Oro": 1.0
+ },
+ "ICOLCAP.CL": {
+  "Colombia": 1.0
+ },
+ "ECOPETROL.CL": {
+  "Colombia": 1.0
+ },
+ "GEB.CL": {
+  "Colombia": 1.0
+ },
+ "ISA.CL": {
+  "Colombia": 1.0
+ },
+ "CIB": {
+  "Colombia": 1.0
+ },
+ "PFGRUPSURA.CL": {
+  "Colombia": 1.0
+ },
+ "cdt_existente": {
+  "Colombia": 1.0
+ },
+ "cdt_360": {
+  "Colombia": 1.0
+ },
+ "BTC-USD": {
+  "Cripto": 1.0
+ },
+ "ETH-USD": {
+  "Cripto": 1.0
+ },
+ "SOL-USD": {
+  "Cripto": 1.0
+ },
+ "HYPE32196-USD": {
+  "Cripto": 1.0
+ },
+ "traslape": {
+  "VOO+SCHD": "SCHD contiene grandes empresas de EE. UU. que también están en VOO; no es diversificación nueva dentro de EE. UU.",
+  "VOO+QQQ": "QQQ es casi todo un subconjunto de VOO (tecnología): duplica la apuesta.",
+  "VXUS+VWO": "VWO (emergentes) ya está dentro de VXUS: duplica emergentes."
+ },
+ "cesantias_colombia_pct": 0.85,
+ "ahorro_empresa_colombia_pct": 0.85
+}

@@ -1,0 +1,4 @@
+{
+  "_nota": "Lo actualiza el asistente al abrir el chat: la página de CNN bloquea scripts, así que se lee con búsqueda web. Fuente: production.dataviz.cnn.io/index/fearandgreed/graphdata",
+  "cnn": {"score": 24.9, "rating": "extreme fear", "fecha": "2026-11-27", "hace_1_semana": 18.6, "hace_1_mes": 32.9, "hace_1_ano": 17.7}
+}

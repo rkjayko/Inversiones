@@ -1,0 +1,34 @@
+{
+  "_nota": "Tasas de Colombia (E.A. = efectivo anual). Actualízalas cuando abras el chat (puedo buscarlas). Las mejores tasas de CDT son de entidades específicas: revisa que tengan cobertura Fogafín y el plazo/monto mínimo.",
+  "actualizado": "2026-11-29",
+  "fuentes": [
+    "banrep.gov.co (tasa política 12,25%, inflación oct-2026 6,30%, IBR overnight 11,40%)",
+    "rankia.co (DTF ~10,2-10,4%, mejores CDT: 360d 13,40% Banco Pichincha, 180d 12,40% Banco W, cuentas digitales hasta ~11%)",
+    "rankia.co / portafolio.co (TES en pesos a 10 años ~13%, subastas 13,9%-14,8%)",
+    "usuario (29-nov-2026): CDT disponible a ~13% E.A.",
+    "usuario (29-nov-2026): CDT disponible a ~13% E.A."
+  ],
+  "tasa_banrep": 12.25,
+  "inflacion_anual": 6.3,
+  "ibr_overnight": 11.4,
+  "dtf": 10.2,
+  "cuenta_remunerada": 11.0,
+  "cdt_180": 13.0,
+  "cdt_360": 13.0,
+  "tes_10y": 13.0,
+  "tes_curva": {
+    "10y": 13.0,
+    "nota": "Solo tengo el dato de 10 años. Completar con TES a 2 y 5 años en cada revisión (búsqueda web)."
+  },
+  "banrep_reuniones_2027": [
+    "enero",
+    "marzo",
+    "abril",
+    "junio",
+    "julio",
+    "septiembre",
+    "octubre",
+    "diciembre"
+  ],
+  "banrep_nota": "Reuniones con decisión de tasa; la fecha exacta se confirma en banrep.gov.co. Último dato: tasa 12.25% mantenida (4 votos a 3 en octubre)."
+}

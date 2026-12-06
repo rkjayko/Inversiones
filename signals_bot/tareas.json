@@ -1,0 +1,33 @@
+{
+ "aporte_mensual": {
+  "texto": "Hacer el aporte del mes y registrarlo (--aporte / --compra)",
+  "cada_dias": 30,
+  "ultima": null
+ },
+ "tramo_usdc": {
+  "texto": "Desplegar el siguiente tramo de USDC (y actualizar usdc.usd y tramos_hechos)",
+  "cada_dias": 30,
+  "ultima": null,
+  "hasta_tramos": 3
+ },
+ "foto_html": {
+  "texto": "Correr --html para guardar la foto del patrimonio",
+  "cada_dias": 7,
+  "ultima": "2026-12-02"
+ },
+ "backup": {
+  "texto": "Copia de seguridad de tus datos (--backup)",
+  "cada_dias": 7,
+  "ultima": "2026-11-30"
+ },
+ "revisar_contrapartes": {
+  "texto": "Revisar concentración por entidad (--contrapartes)",
+  "cada_dias": 30,
+  "ultima": "2026-11-30"
+ },
+ "revision_anual": {
+  "texto": "Revisión anual (--anual)",
+  "cada_dias": 365,
+  "ultima": "2026-11-30"
+ }
+}

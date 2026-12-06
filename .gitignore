@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.DS_Store
+.idea/
+.pytest_cache/
+.cache/
+backups/
+estado.json
+dashboard.html
+.env
+portfolio.json

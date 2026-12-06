@@ -1,0 +1,41 @@
+{
+  "_nota": "Calendario manual. FOMC verificado en federalreserve.gov (18-nov-2026). Añade otros eventos con fecha AAAA-MM-DD.",
+  "eventos": [
+    {
+      "fecha": "2026-12-09",
+      "texto": "Decisión de tasas de la Fed (FOMC, 8-9 dic). Suele mover acciones, cripto y dólar."
+    },
+    {
+      "fecha": "2027-01-27",
+      "texto": "Decisión de la Fed (FOMC, 26-27 ene)."
+    },
+    {
+      "fecha": "2027-03-17",
+      "texto": "Decisión de la Fed (FOMC, 16-17 mar)."
+    },
+    {
+      "fecha": "2027-04-28",
+      "texto": "Decisión de la Fed (FOMC, 27-28 abr)."
+    },
+    {
+      "fecha": "2027-06-09",
+      "texto": "Decisión de la Fed (FOMC, 8-9 jun)."
+    },
+    {
+      "fecha": "2027-07-28",
+      "texto": "Decisión de la Fed (FOMC, 27-28 jul)."
+    },
+    {
+      "fecha": "2027-09-15",
+      "texto": "Decisión de la Fed (FOMC, 14-15 sep)."
+    },
+    {
+      "fecha": "2027-10-27",
+      "texto": "Decisión de la Fed (FOMC, 26-27 oct)."
+    },
+    {
+      "fecha": "2027-11-17",
+      "texto": "Decisión de la Fed (FOMC, 16-17 nov)."
+    }
+  ]
+}

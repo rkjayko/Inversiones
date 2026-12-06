@@ -1,0 +1,11 @@
+{
+  "_nota": "Qué datos necesitan búsqueda web y cuándo se actualizaron por última vez. 'ttl' = días de vigencia. Los demás datos (precios, dólar, TRM, VIX, Fear & Greed cripto, DefiLlama, FRED) se descargan solos, sin gastar tokens.",
+  "items": {
+    "tasas_colombia": {"fecha": "2026-11-29", "ttl": 7, "archivo": "rates.json", "buscar": "tasas CDT 360 días Colombia hoy; tasa Banrep; inflación DANE; cuenta remunerada", "campos": "cdt_180, cdt_360, cuenta_remunerada, tasa_banrep, inflacion_anual, dtf, tes_10y"},
+    "cape_sp500": {"fecha": "2026-11-25", "ttl": 14, "archivo": "valuation.json", "buscar": "Shiller CAPE ratio S&P 500 current value", "campos": "cape_sp500.valor"},
+    "pronosticos_dolar": {"fecha": "2026-11-29", "ttl": 14, "archivo": "fx_view.json", "buscar": "pronóstico dólar Colombia cierre 2027 analistas", "campos": "pronosticos[]"},
+    "cnn_fear_greed": {"fecha": "2026-11-27", "ttl": 7, "archivo": "sentiment.json", "buscar": "web_fetch production.dataviz.cnn.io/index/fearandgreed/graphdata (selective, searchPhrase 'fear_and_greed')", "campos": "cnn.score, cnn.rating"},
+    "fed_expectativas": {"fecha": "2026-11-29", "ttl": 7, "archivo": "(solo informar)", "buscar": "CME FedWatch probabilidad próxima reunión Fed", "campos": "ninguno", "solo_si_evento_en_dias": 14},
+    "tes_curva": {"fecha": "2026-11-29", "ttl": 30, "archivo": "rates.json", "buscar": "rendimiento TES tasa fija 2 y 5 años", "campos": "tes_curva"}
+  }
+}
